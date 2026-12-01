@@ -1,0 +1,15 @@
+# Antete de securitate pentru toate paginile (Cloudflare Pages).
+# frame-src: harta OpenStreetMap, încărcată doar când vizitatorul apasă „Show map”.
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=(), interest-cohort=()
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; frame-src https://www.openstreetmap.org; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+
+# Fonturile nu se schimbă: un an în cache.
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/paywren/vendor/*
+  Cache-Control: public, max-age=2592000

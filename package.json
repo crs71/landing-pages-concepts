@@ -1,0 +1,17 @@
+{
+  "name": "landing-pages-concepts",
+  "private": true,
+  "description": "Three concept landing pages (dental clinic, café, SaaS) by Cristian Costea. Static HTML/CSS/JS, no build step.",
+  "scripts": {
+    "serve": "node scripts/server.mjs",
+    "og": "node scripts/og.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@fontsource/work-sans": "^5.3.0",
+    "gsap": "^3.15.1",
+    "sharp": "^0.34.5"
+  }
+}

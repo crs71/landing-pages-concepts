@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molarbay Dental — Gentle dentistry with upfront prices (concept)</title>
+  <meta name="description" content="Concept landing page for a dental clinic: gentle care, prices listed before treatment, Saturday hours and appointments this week. Designed and built by Cristian Costea.">
+  <meta name="theme-color" content="#0E7C86">
+  <link rel="canonical" href="https://landing-pages-concepts.pages.dev/molarbay/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Molarbay Dental (concept)">
+  <meta property="og:title" content="Molarbay Dental — Gentle dentistry with upfront prices">
+  <meta property="og:description" content="A concept landing page for a dental clinic, built for conversion: one clear call to action, a short booking form and prices you see first.">
+  <meta property="og:url" content="https://landing-pages-concepts.pages.dev/molarbay/">
+  <meta property="og:image" content="https://landing-pages-concepts.pages.dev/molarbay/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Molarbay Dental concept landing page: 'Gentle dentistry. Prices you see before you sit down.'">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/manrope-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+
+  <!-- Datele structurate pentru Google. Adresa e fictivă: e un proiect concept. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Molarbay Dental (concept project)",
+    "description": "Concept website for a fictional dental clinic. Not a real business.",
+    "url": "https://landing-pages-concepts.pages.dev/molarbay/",
+    "image": "https://landing-pages-concepts.pages.dev/molarbay/og.png",
+    "priceRange": "€€",
+    "currenciesAccepted": "EUR",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Exemplo 12 (sample address)",
+      "addressLocality": "Lisbon",
+      "addressCountry": "PT"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "availableService": [
+      { "@type": "MedicalProcedure", "name": "Cleaning and check-up" },
+      { "@type": "MedicalProcedure", "name": "Teeth whitening" },
+      { "@type": "MedicalProcedure", "name": "Fillings" },
+      { "@type": "MedicalProcedure", "name": "Dental implants" },
+      { "@type": "MedicalProcedure", "name": "Children's dentistry" },
+      { "@type": "MedicalProcedure", "name": "Emergency appointments" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Iconițele, desenate o singură dată și refolosite cu <use> -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-tooth" viewBox="0 0 24 24"><path d="M7.5 3C5 3 3.5 5 3.5 7.6c0 2 .8 3.4 1.4 5.2.6 1.8.8 4.3 1.4 6.3.4 1.3 1 1.9 1.8 1.9 1.1 0 1.4-1.3 1.7-2.9.3-1.6.7-3.3 2.2-3.3s1.9 1.7 2.2 3.3c.3 1.6.6 2.9 1.7 2.9.8 0 1.4-.6 1.8-1.9.6-2 .8-4.5 1.4-6.3.6-1.8 1.4-3.2 1.4-5.2C20.5 5 19 3 16.5 3c-1.8 0-2.7 1-4.5 1S9.3 3 7.5 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.4 2.4M15.3 15.3l2.4 2.4M6.3 17.7l2.4-2.4M15.3 8.7l2.4-2.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-fill" viewBox="0 0 24 24"><path d="M7.5 3C5 3 3.5 5 3.5 7.6c0 2 .8 3.4 1.4 5.2.6 1.8.8 4.3 1.4 6.3.4 1.3 1 1.9 1.8 1.9 1.1 0 1.4-1.3 1.7-2.9.3-1.6.7-3.3 2.2-3.3s1.9 1.7 2.2 3.3c.3 1.6.6 2.9 1.7 2.9.8 0 1.4-.6 1.8-1.9.6-2 .8-4.5 1.4-6.3.6-1.8 1.4-3.2 1.4-5.2C20.5 5 19 3 16.5 3c-1.8 0-2.7 1-4.5 1S9.3 3 7.5 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="8.5" r="2.2" fill="currentColor"/></symbol>
+    <symbol id="i-implant" viewBox="0 0 24 24"><path d="M7 3h10l-1 5H8L7 3ZM9 8h6M9.5 11h5M10 14h4M10.5 17h3M11.5 20h1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-kid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="9" cy="10.5" r="1" fill="currentColor"/><circle cx="15" cy="10.5" r="1" fill="currentColor"/><path d="M8.5 14.5c1 1.4 2.2 2 3.5 2s2.5-.6 3.5-2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-urgent" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 9v4.5l3 2M9.5 2.5h5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3-8.7 8.7-8.3-8.3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <p class="concept-strip">Concept project by Cristian Costea — Molarbay Dental is not a real clinic.</p>
+
+  <header class="header" data-header>
+    <div class="wrap header-row">
+      <a class="logo" href="#top">
+        <svg class="logo-mark" aria-hidden="true"><use href="#i-tooth"/></svg>
+        <span>Molarbay<span class="logo-sub">Dental</span></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main" data-nav>
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#team">Team</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-cta btn-sm" href="#book">Book a visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero: o promisiune, un singur îndemn principal, dovezi de încredere imediat sub el -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Family &amp; cosmetic dentistry · Lisbon</p>
+          <h1 id="hero-title">Gentle dentistry. <span class="accent">Prices you see</span> before you sit down.</h1>
+          <p class="lead">Check-ups, cleanings and fillings without surprises: a written plan and a price for every step, explained before we start.</p>
+          <div class="hero-actions">
+            <a class="btn btn-cta" href="#book">Request an appointment <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="link-quiet" href="#prices">See prices</a>
+          </div>
+          <ul class="trust" aria-label="Why patients choose us">
+            <li><svg aria-hidden="true"><use href="#i-calendar"/></svg> Appointments this week</li>
+            <li><svg aria-hidden="true"><use href="#i-clock"/></svg> Open Saturdays</li>
+            <li><svg aria-hidden="true"><use href="#i-tag"/></svg> Prices listed upfront</li>
+          </ul>
+        </div>
+
+        <!-- Vizualul din hero e construit din HTML și SVG, nu e o poză: se încarcă instant -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blob"></div>
+          <svg class="hero-tooth" viewBox="0 0 24 24"><use href="#i-tooth"/></svg>
+          <svg class="hero-spark s1" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+          <svg class="hero-spark s2" viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+          <div class="float-card fc-slot">
+            <svg><use href="#i-calendar"/></svg>
+            <div><span class="fc-label">Next free slot</span><strong>Thursday, 10:30</strong></div>
+          </div>
+          <div class="float-card fc-price">
+            <svg><use href="#i-tag"/></svg>
+            <div><span class="fc-label">Cleaning &amp; check-up</span><strong>from €45</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Servicii: fiecare card duce direct în formular, cu serviciul deja ales -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title">Everything your teeth need, under one roof</h2>
+          <p>From a first check-up to an implant, with the same team and the same rule: you know the price before we begin.</p>
+        </div>
+        <ul class="cards">
+          <li class="card">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-tooth"/></svg>
+            <h3>Cleaning &amp; check-up</h3>
+            <p>A full exam, X-rays when needed and a gentle professional clean. About 45 minutes.</p>
+            <a class="card-link" href="#book" data-service="cleaning">Book a cleaning <span class="visually-hidden">appointment</span></a>
+          </li>
+          <li class="card">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            <h3>Teeth whitening</h3>
+            <p>In-clinic whitening in one visit, or a take-home kit fitted to your teeth.</p>
+            <a class="card-link" href="#book" data-service="whitening">Book whitening</a>
+          </li>
+          <li class="card">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-fill"/></svg>
+            <h3>Fillings</h3>
+            <p>Tooth-coloured fillings that match your smile, with local anaesthetic as standard.</p>
+            <a class="card-link" href="#book" data-service="filling">Book a filling</a>
+          </li>
+          <li class="card">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-implant"/></svg>
+            <h3>Dental implants</h3>
+            <p>A 3D scan, a written plan and a fixed price for the whole treatment.</p>
+            <a class="card-link" href="#book" data-service="implant">Book an implant consultation</a>
+          </li>
+          <li class="card">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-kid"/></svg>
+            <h3>Children's dentistry</h3>
+            <p>Short, playful visits that help kids stay calm, and free check-ups under 12.</p>
+            <a class="card-link" href="#book" data-service="kids">Book for your child</a>
+          </li>
+          <li class="card card-urgent">
+            <svg class="card-icon" aria-hidden="true"><use href="#i-urgent"/></svg>
+            <h3>Emergency visits</h3>
+            <p>Toothache or a broken tooth? We keep slots free every day for urgent cases.</p>
+            <a class="card-link" href="#book" data-service="emergency">Request an urgent slot</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Prețuri orientative: răspunde la întrebarea care oprește cele mai multe programări -->
+    <section class="section section-tint" id="prices" aria-labelledby="prices-title">
+      <div class="wrap prices-grid">
+        <div class="section-head">
+          <p class="eyebrow">Prices</p>
+          <h2 id="prices-title">Clear prices, before any treatment</h2>
+          <p>These are starting prices. After your consultation you get a written plan with the exact cost of every step, and nothing changes without your agreement.</p>
+          <a class="btn btn-primary" href="#book">Book a consultation</a>
+        </div>
+        <div class="table-wrap">
+          <table class="price-table">
+            <caption class="visually-hidden">Starting prices for common treatments, in euros</caption>
+            <thead>
+              <tr><th scope="col">Treatment</th><th scope="col">From</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Consultation &amp; check-up</th><td>€30</td></tr>
+              <tr><th scope="row">Professional cleaning</th><td>€45</td></tr>
+              <tr><th scope="row">Tooth-coloured filling</th><td>€60</td></tr>
+              <tr><th scope="row">In-clinic whitening</th><td>€220</td></tr>
+              <tr><th scope="row">Root canal (one canal)</th><td>€180</td></tr>
+              <tr><th scope="row">Implant with crown</th><td>€1,150</td></tr>
+              <tr><th scope="row">Children's check-up (under 12)</th><td>Free</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Sample prices for a concept project.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Prima vizită în trei pași: scade frica de necunoscut -->
+    <section class="section" aria-labelledby="steps-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Your first visit</p>
+          <h2 id="steps-title">Three steps, no surprises</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Request a time</h3>
+            <p>Pick a service and a time that suits you. We confirm within one working day.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>Consultation &amp; written plan</h3>
+            <p>We examine, explain what we see and give you a plan with every price on it.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>Treatment at your pace</h3>
+            <p>You decide what to do and when. Take the plan home and think about it first.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Echipa: portrete ilustrate în SVG, nu poze cu oameni reali -->
+    <section class="section section-tint" id="team" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Team</p>
+          <h2 id="team-title">The people you will meet</h2>
+          <p>Illustrated portraits of fictional dentists. This is a concept project.</p>
+        </div>
+        <ul class="team">
+          <li class="person">
+            <svg class="avatar" viewBox="0 0 120 120" role="img" aria-label="Illustrated portrait of Dr. Ana Ribeiro">
+              <circle cx="60" cy="60" r="60" fill="#CFEFEA"/>
+              <path d="M22 120c3-22 19-32 38-32s35 10 38 32Z" fill="#FFFFFF"/>
+              <path d="M50 88l10 14 10-14" fill="#0E7C86"/>
+              <rect x="52" y="70" width="16" height="16" rx="6" fill="#E9B998"/>
+              <path d="M34 58c0-20 11-32 26-32s26 12 26 32c0 14-4 24-8 30H42c-4-6-8-16-8-30Z" fill="#3B2A22"/>
+              <ellipse cx="60" cy="56" rx="19" ry="22" fill="#F1C7A6"/>
+              <path d="M41 50c6-12 14-16 27-13 6 2 10 7 12 13-9-4-25-3-39 0Z" fill="#3B2A22"/>
+              <circle cx="53" cy="58" r="2" fill="#0F2A3D"/><circle cx="67" cy="58" r="2" fill="#0F2A3D"/>
+              <path d="M54 67c3 3 9 3 12 0" stroke="#0F2A3D" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+            <h3>Dr. Ana Ribeiro</h3>
+            <p class="role">General dentist · clinic lead</p>
+            <p>Calm first visits and long-term plans for the whole family.</p>
+          </li>
+          <li class="person">
+            <svg class="avatar" viewBox="0 0 120 120" role="img" aria-label="Illustrated portrait of Dr. Tomás Vidal">
+              <circle cx="60" cy="60" r="60" fill="#FDE2DA"/>
+              <path d="M22 120c3-22 19-32 38-32s35 10 38 32Z" fill="#FFFFFF"/>
+              <path d="M50 88l10 14 10-14" fill="#F26B4F"/>
+              <rect x="52" y="70" width="16" height="16" rx="6" fill="#B07B57"/>
+              <ellipse cx="60" cy="55" rx="19" ry="22" fill="#C68E68"/>
+              <path d="M40 50c0-14 9-22 20-22s20 8 20 22c-6-6-14-8-20-8s-14 2-20 8Z" fill="#1E1E24"/>
+              <path d="M44 64c2 12 8 17 16 17s14-5 16-17c-4 6-10 8-16 8s-12-2-16-8Z" fill="#1E1E24"/>
+              <circle cx="53" cy="56" r="2" fill="#0F2A3D"/><circle cx="67" cy="56" r="2" fill="#0F2A3D"/>
+              <path d="M55 66c3 2 7 2 10 0" stroke="#F7E6DA" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+            <h3>Dr. Tomás Vidal</h3>
+            <p class="role">Implants &amp; oral surgery</p>
+            <p>Plans every implant from a 3D scan and quotes one fixed price.</p>
+          </li>
+          <li class="person">
+            <svg class="avatar" viewBox="0 0 120 120" role="img" aria-label="Illustrated portrait of Dr. Mei Laurent">
+              <circle cx="60" cy="60" r="60" fill="#DDE7F3"/>
+              <path d="M22 120c3-22 19-32 38-32s35 10 38 32Z" fill="#FFFFFF"/>
+              <path d="M50 88l10 14 10-14" fill="#0F2A3D"/>
+              <rect x="52" y="70" width="16" height="16" rx="6" fill="#E3B48F"/>
+              <path d="M38 60c0-22 10-34 22-34s22 12 22 34v8H38Z" fill="#141418"/>
+              <ellipse cx="60" cy="57" rx="18" ry="21" fill="#F0CDA9"/>
+              <path d="M42 52c4-14 12-19 18-19s14 5 18 19c-6-5-12-8-18-8s-12 3-18 8Z" fill="#141418"/>
+              <circle cx="60" cy="27" r="8" fill="#141418"/>
+              <circle cx="53" cy="58" r="2" fill="#0F2A3D"/><circle cx="67" cy="58" r="2" fill="#0F2A3D"/>
+              <path d="M54 67c3 3 9 3 12 0" stroke="#0F2A3D" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+            <h3>Dr. Mei Laurent</h3>
+            <p class="role">Children's dentist</p>
+            <p>Turns the first check-up into a game, so the second one is easy.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Testimoniale: marcate clar ca exemple, nu recenzii reale -->
+    <section class="section" aria-labelledby="quotes-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">What patients say</p>
+          <h2 id="quotes-title">Sample testimonials</h2>
+          <p>Written for this concept to show the layout. They are not real reviews.</p>
+        </div>
+        <ul class="quotes">
+          <li class="quote">
+            <span class="badge">Sample testimonial</span>
+            <blockquote><p>“I hadn't been to a dentist in six years. They showed me every price before starting, and nothing changed at the end.”</p></blockquote>
+            <p class="who">Sample patient, cleaning &amp; two fillings</p>
+          </li>
+          <li class="quote">
+            <span class="badge">Sample testimonial</span>
+            <blockquote><p>“My son asked when we can go back. I never thought I would hear that about a dentist.”</p></blockquote>
+            <p class="who">Sample parent, children's check-up</p>
+          </li>
+          <li class="quote">
+            <span class="badge">Sample testimonial</span>
+            <blockquote><p>“Booked on Tuesday, seen on Thursday. The Saturday hours are what made it possible.”</p></blockquote>
+            <p class="who">Sample patient, emergency visit</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. Formularul: scurt, cu validare clară; în demo nu trimite nimic -->
+    <section class="section section-book" id="book" aria-labelledby="book-title">
+      <div class="wrap book-grid">
+        <div class="book-intro">
+          <p class="eyebrow eyebrow-light">Book a visit</p>
+          <h2 id="book-title">Request an appointment</h2>
+          <p>Tell us what you need and when. We reply within one working day to confirm the exact time.</p>
+          <ul class="checks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Takes under a minute</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> No payment needed to book</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Free to change or cancel</li>
+          </ul>
+        </div>
+
+        <form class="form" novalidate data-form aria-describedby="form-demo-note">
+          <p class="demo-note" id="form-demo-note">Demo form — submissions are disabled and nothing is sent.</p>
+
+          <div class="error-summary" tabindex="-1" hidden data-error-summary>
+            <h3>Please check these fields</h3>
+            <ul data-error-list></ul>
+          </div>
+
+          <div class="field">
+            <label for="f-service">Service</label>
+            <select id="f-service" name="service" required aria-describedby="e-service">
+              <option value="">Choose a service</option>
+              <option value="cleaning">Cleaning &amp; check-up</option>
+              <option value="whitening">Teeth whitening</option>
+              <option value="filling">Filling</option>
+              <option value="implant">Implant consultation</option>
+              <option value="kids">Children's check-up</option>
+              <option value="emergency">Emergency visit</option>
+            </select>
+            <p class="error" id="e-service"></p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-date">Preferred day</label>
+              <input id="f-date" name="date" type="date" required aria-describedby="h-date e-date">
+              <p class="hint" id="h-date">Monday to Saturday</p>
+              <p class="error" id="e-date"></p>
+            </div>
+            <div class="field">
+              <label for="f-time">Preferred time</label>
+              <select id="f-time" name="time" required aria-describedby="e-time">
+                <option value="">Choose a time</option>
+                <option value="morning">Morning (until 12:00)</option>
+                <option value="midday">Midday (12:00–15:00)</option>
+                <option value="evening">Late afternoon (15:00–19:00)</option>
+              </select>
+              <p class="error" id="e-time"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="error" id="e-name"></p>
+          </div>
+
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="h-email e-email">
+            <p class="hint" id="h-email">We only use it to confirm your appointment.</p>
+            <p class="error" id="e-email"></p>
+          </div>
+
+          <button class="btn btn-cta btn-block" type="submit">Request appointment</button>
+
+          <div class="success" role="status" tabindex="-1" hidden data-success>
+            <svg aria-hidden="true"><use href="#i-check"/></svg>
+            <div>
+              <h3>Request received — demo only</h3>
+              <p data-success-text>On a real site, the clinic would now email you to confirm the time. In this concept, nothing was sent or stored.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 8. Întrebări frecvente: <details> merge și fără JavaScript -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Questions before your visit</h2>
+          <p>Something else on your mind? Ask it in the booking form and we will answer when we confirm.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Will the treatment hurt?</summary>
+            <p>Most treatments are done with local anaesthetic, and we check in with you throughout. You can raise a hand to pause at any moment.</p>
+          </details>
+          <details>
+            <summary>How do I know the final price?</summary>
+            <p>After the consultation you get a written plan with the price of every step. If something changes during treatment, we stop and ask you first.</p>
+          </details>
+          <details>
+            <summary>Do you take new patients?</summary>
+            <p>Yes. Most new patients are seen within the same week, and we keep daily slots for emergencies.</p>
+          </details>
+          <details>
+            <summary>Are you open on Saturday?</summary>
+            <p>Yes, from 9:00 to 14:00. Weekdays we are open from 8:30 to 19:00.</p>
+          </details>
+          <details>
+            <summary>Can I pay in instalments?</summary>
+            <p>For treatments over €500 you can split the cost into up to six monthly payments at no extra charge.</p>
+          </details>
+          <details>
+            <summary>What should I bring to the first visit?</summary>
+            <p>A list of any medicines you take and, if you have them, recent dental X-rays. Arrive five minutes early to fill in a short health form.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Program și hartă: harta se încarcă doar la cerere, ca să nu încetinească pagina -->
+    <section class="section section-tint" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="eyebrow">Opening hours</p>
+          <h2 id="visit-title">Open six days a week</h2>
+          <table class="hours">
+            <caption class="visually-hidden">Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday – Friday</th><td>8:30 – 19:00</td></tr>
+              <tr><th scope="row">Saturday</th><td>9:00 – 14:00</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <p class="address"><svg aria-hidden="true"><use href="#i-pin"/></svg> Rua Exemplo 12, Lisbon <span class="tag">sample address</span></p>
+          <a class="btn btn-cta" href="#book">Book a visit</a>
+        </div>
+        <div class="map" data-map>
+          <div class="map-facade">
+            <svg class="map-art" viewBox="0 0 400 260" aria-hidden="true">
+              <rect width="400" height="260" fill="#E6EFF2"/>
+              <path d="M0 180C80 160 120 200 200 185S330 140 400 160V260H0Z" fill="#CFE4EC"/>
+              <path d="M-10 70 410 120M120 -10 160 270M260 -10 240 270M-10 220 410 200" stroke="#FFFFFF" stroke-width="14"/>
+              <path d="M-10 70 410 120M120 -10 160 270M260 -10 240 270" stroke="#DCE6EA" stroke-width="2"/>
+              <circle cx="205" cy="112" r="16" fill="#0E7C86"/>
+              <circle cx="205" cy="112" r="6" fill="#FFFFFF"/>
+            </svg>
+            <button class="btn btn-primary map-btn" type="button" data-map-btn>Show map</button>
+            <p class="map-note">Loads OpenStreetMap only when you ask for it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div>
+        <a class="logo logo-light" href="#top">
+          <svg class="logo-mark" aria-hidden="true"><use href="#i-tooth"/></svg>
+          <span>Molarbay<span class="logo-sub">Dental</span></span>
+        </a>
+        <p class="concept"><strong>Concept project by Cristian Costea — not a real business.</strong> Names, prices, people and the address are fictional. Built with HTML, CSS and a little JavaScript.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#prices">Prices</a>
+        <a href="#faq">FAQ</a>
+        <a href="../molarbay-premium/">See the Premium package</a>
+        <a href="../">More landing page concepts</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Pe telefon, butonul de programare rămâne la îndemână -->
+  <div class="sticky-cta" data-sticky-cta>
+    <a class="btn btn-cta btn-block" href="#book">Request an appointment</a>
+  </div>
+</body>
+</html>

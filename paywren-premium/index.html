@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paywren Premium — Live invoice demo &amp; interactive SaaS page (concept)</title>
+  <meta name="description" content="The premium package of the Paywren concept: a live invoice demo that goes from draft to paid, a time-saved calculator, scroll storytelling, animated pricing and a sign-up wizard.">
+  <meta name="theme-color" content="#14123A">
+  <link rel="canonical" href="https://landing-pages-concepts.pages.dev/paywren-premium/">
+  <link rel="icon" href="../paywren/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../paywren/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Paywren Premium — the interactive package (concept)">
+  <meta property="og:description" content="Same SaaS, premium package: a live invoice demo, a time-saved calculator and scroll storytelling.">
+  <meta property="og:url" content="https://landing-pages-concepts.pages.dev/paywren-premium/">
+  <meta property="og:image" content="https://landing-pages-concepts.pages.dev/paywren-premium/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="../paywren/fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../paywren/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../paywren/style.css">
+  <link rel="stylesheet" href="../shared/fx.css">
+  <link rel="stylesheet" href="premium.css">
+  <script src="../shared/fx.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="wren" viewBox="0 0 32 32"><path d="M5 19c0-6.6 5.4-12 12-12 3.2 0 5.8 1.2 7.5 3.3L29 9l-2.6 4.1c.4 1 .6 2.2.6 3.4C27 23 21.6 27 15.5 27H8l-5 3 2.6-5.4C5.2 23 5 21 5 19Z" fill="currentColor"/><circle cx="21.5" cy="12.5" r="1.6" fill="#14123A"/><path d="M9 21c3 0 6.5-1.5 8.5-5" fill="none" stroke="#14123A" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16ZM10 20.5a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M7 15h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.5 5.4 3.5 8.5s-1 5.9-3.5 8.5c-2.5-2.6-3.5-5.4-3.5-8.5s1-5.9 3.5-8.5Z" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3v4h4M9 12h6M9 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 13l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-dash" viewBox="0 0 24 24"><path d="M7 12h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M3.5 13h17M12 9v11.5M12 9C10 4 6 5 7.5 7.5 8.5 9 12 9 12 9Zm0 0c2-5 6-4 4.5-1.5C15.5 9 12 9 12 9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <div class="fx-loader" data-loader aria-hidden="true">
+    <div class="loader-wren"><svg viewBox="0 0 32 32"><use href="#wren"/></svg><span class="loader-bar"><span></span></span></div>
+  </div>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="concept-strip">Concept project by Cristian Costea — <strong>Premium package</strong>. Paywren is not a real product.</p>
+
+  <div class="dark p-dark">
+    <!-- fundal animat: pete de culoare care se mișcă lent + o rețea fină -->
+    <div class="mesh" aria-hidden="true"><span class="m1"></span><span class="m2"></span><span class="m3"></span></div>
+    <div class="grid-lines" aria-hidden="true"></div>
+
+    <header class="header" data-header>
+      <div class="wrap header-row">
+        <a class="logo" href="#top"><svg aria-hidden="true"><use href="#wren"/></svg>Paywren</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+          <span class="menu-icon" aria-hidden="true"></span><span class="visually-hidden">Menu</span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Main" data-nav>
+          <a href="#demo">Live demo</a>
+          <a href="#how">How it works</a>
+          <a href="#calc">Time saved</a>
+          <a href="#pricing">Pricing</a>
+          <button class="btn btn-cta btn-sm" type="button" data-open-modal="signup" data-magnetic="0.25">Start free</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero p-hero" id="top" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="pill fx-in"><span class="dot" aria-hidden="true"></span> New: reminders in your own tone</p>
+            <h1 id="hero-title" class="fx-in fx-d1">Send the invoice. <span class="grad">Paywren</span> <span class="swap" data-swap><span class="grad is-on">chases the payment.</span><span class="grad" aria-hidden="true">sends the reminders.</span><span class="grad" aria-hidden="true">gets you paid.</span></span></h1>
+            <p class="lead fx-in fx-d2">Polite, automatic reminders until the client pays, a card payment link on every invoice and a tidy export for your accountant. Try it below, no sign-up.</p>
+            <div class="hero-actions fx-in fx-d3">
+              <button class="btn btn-cta btn-shine" type="button" data-open-modal="signup" data-magnetic>Start free — no card needed <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+              <a class="link-light" href="#demo">Try the live demo ↓</a>
+            </div>
+            <ul class="hero-points fx-in fx-d4">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Free for your first 5 clients</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg> Cancel any time</li>
+            </ul>
+          </div>
+
+          <div class="mock-wrap fx-rise3d fx-d2" data-tilt="9">
+            <div class="mock p-mock" aria-hidden="true">
+              <span class="glare"></span>
+              <div class="mock-bar"><span></span><span></span><span></span><em>app.paywren.example</em></div>
+              <div class="mock-body">
+                <div class="mock-stats">
+                  <div class="stat"><span>Paid this month</span><strong data-live-paid>€8,420</strong><small class="up">+18%</small></div>
+                  <div class="stat"><span>Outstanding</span><strong data-live-out>€2,150</strong><small>3 invoices</small></div>
+                </div>
+                <div class="mock-chart"><span class="bar b1"></span><span class="bar b2"></span><span class="bar b3"></span><span class="bar b4"></span><span class="bar b5"></span><span class="bar b6"></span></div>
+                <ul class="mock-list" data-live-list>
+                  <li><span class="who">Studio Nord</span><span class="amt">€1,200</span><span class="st st-paid">Paid</span></li>
+                  <li><span class="who">Lumen Apps</span><span class="amt">€850</span><span class="st st-sent">Reminder sent</span></li>
+                  <li><span class="who">Atelier Rossi</span><span class="amt">€1,300</span><span class="st st-due">Due in 3 days</span></li>
+                </ul>
+              </div>
+            </div>
+            <!-- notificări care apar pe rând lângă mockup -->
+            <div class="notif n1" aria-hidden="true"><svg><use href="#i-bell"/></svg><div><strong>Reminder sent</strong><span>Lumen Apps · 3 days late</span></div></div>
+            <div class="notif n2" aria-hidden="true"><svg><use href="#i-card"/></svg><div><strong>Payment received</strong><span>Studio Nord paid €1,200</span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="fx-marquee p-marquee" aria-hidden="true">
+        <div class="fx-marquee-track"><span>Automatic reminders</span><span>●</span><span>Card payment links</span><span>●</span><span>Any currency</span><span>●</span><span>Accountant export</span><span>●</span><span>Recurring invoices</span><span>●</span><span>PDF in your colours</span><span>●</span><span>Automatic reminders</span><span>●</span><span>Card payment links</span><span>●</span><span>Any currency</span><span>●</span><span>Accountant export</span><span>●</span><span>Recurring invoices</span><span>●</span><span>PDF in your colours</span><span>●</span></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="light">
+    <!-- demo live: factura se completează pe loc și „călătorește” de la ciornă la plătită -->
+    <section class="section" id="demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Live demo</p>
+          <h2 id="demo-title" data-split>Write an invoice. Watch it get paid.</h2>
+          <p>Type a client and your hours. Press send and follow the invoice from draft to paid, the way Paywren would handle it (sped up, and nothing is really sent).</p>
+        </div>
+        <div class="demo-grid">
+          <form class="demo-form" data-demo-form novalidate>
+            <div class="field"><label for="d-client">Client</label><input id="d-client" value="Studio Nord" autocomplete="off" data-d="client"></div>
+            <div class="field-row2">
+              <div class="field"><label for="d-hours">Hours</label><input id="d-hours" type="number" min="1" max="400" value="24" inputmode="numeric" data-d="hours"></div>
+              <div class="field"><label for="d-rate">Rate (€/hour)</label><input id="d-rate" type="number" min="5" max="500" value="45" inputmode="numeric" data-d="rate"></div>
+            </div>
+            <div class="field"><label for="d-project">Project</label><input id="d-project" value="Website redesign" autocomplete="off" data-d="project"></div>
+            <label class="toggle"><input type="checkbox" checked data-d="vat"><span class="t-track" aria-hidden="true"><span></span></span> Add 19% VAT</label>
+            <button class="btn btn-cta btn-block" type="submit" data-send>Send invoice <svg aria-hidden="true"><use href="#i-send"/></svg></button>
+            <p class="error" data-demo-error></p>
+          </form>
+
+          <div class="invoice-stage">
+            <article class="invoice" data-invoice aria-live="polite">
+              <header class="inv-head">
+                <span class="inv-logo"><svg aria-hidden="true"><use href="#wren"/></svg> Your Studio</span>
+                <span class="inv-status" data-inv-status>Draft</span>
+              </header>
+              <p class="inv-no">Invoice #2026-041</p>
+              <dl class="inv-meta">
+                <div><dt>Billed to</dt><dd data-inv="client">Studio Nord</dd></div>
+                <div><dt>Due</dt><dd data-inv="due">in 14 days</dd></div>
+              </dl>
+              <table class="inv-table">
+                <thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Amount</th></tr></thead>
+                <tbody><tr><td data-inv="project">Website redesign</td><td data-inv="hours">24 h</td><td data-inv="sub">€1,080</td></tr></tbody>
+              </table>
+              <p class="inv-line"><span>VAT</span><span data-inv="vat">€205</span></p>
+              <p class="inv-total"><span>Total</span><strong data-inv="total">€1,285</strong></p>
+              <p class="inv-pay"><svg aria-hidden="true"><use href="#i-card"/></svg> Pay by card: pay.paywren.example/2026-041</p>
+              <span class="stamp" data-stamp aria-hidden="true">PAID</span>
+            </article>
+            <ol class="pipeline" data-pipeline aria-label="Invoice progress">
+              <li data-stage="draft" class="is-on"><span class="pip"></span>Draft</li>
+              <li data-stage="sent"><span class="pip"></span>Sent</li>
+              <li data-stage="reminder"><span class="pip"></span>Reminder</li>
+              <li data-stage="paid"><span class="pip"></span>Paid</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- cum funcționează: telefonul rămâne fixat, iar pașii îi schimbă ecranul -->
+    <section class="section section-tint" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title" data-split>From “done” to “paid” in three steps</h2>
+        </div>
+        <div class="scrolly" data-scrolly>
+          <div class="phone-col">
+            <div class="phone" aria-hidden="true">
+              <div class="phone-notch"></div>
+              <div class="screen" data-screen="1"><p class="scr-title">New invoice</p><span class="scr-line w80"></span><span class="scr-line w60"></span><span class="scr-box">24 h × €45</span><span class="scr-btn">Send</span></div>
+              <div class="screen" data-screen="2"><p class="scr-title">Pay €1,285</p><span class="scr-card"><svg><use href="#i-card"/></svg>•••• 4242</span><span class="scr-btn lime">Pay now</span><span class="scr-small">Secure card payment</span></div>
+              <div class="screen" data-screen="3"><p class="scr-title">Paid ✓</p><span class="scr-big">€1,285</span><span class="scr-line w80"></span><span class="scr-small">Export ready for your accountant</span></div>
+            </div>
+          </div>
+          <ol class="scrolly-steps">
+            <li class="s-step is-active" data-s="1"><span class="step-num" aria-hidden="true">1</span><h3>Create the invoice</h3><p>Pick the client, add your hours or a fixed price. VAT, currency and your logo are filled in for you.</p></li>
+            <li class="s-step" data-s="2"><span class="step-num" aria-hidden="true">2</span><h3>The client pays from a link</h3><p>Every invoice has a secure card payment link. If it's late, Paywren sends friendly reminders on the schedule you choose.</p></li>
+            <li class="s-step" data-s="3"><span class="step-num" aria-hidden="true">3</span><h3>Money in, books ready</h3><p>The invoice is marked paid on its own, and your accountant gets one clean export at the end of the month.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- calculatorul de timp câștigat -->
+    <section class="section" id="calc" aria-labelledby="calc-title">
+      <div class="wrap calc-grid">
+        <div>
+          <p class="eyebrow">Time saved</p>
+          <h2 id="calc-title" data-split>How much time do late invoices cost you?</h2>
+          <div class="slider">
+            <label for="c-inv">Invoices you send a month <output for="c-inv" data-out="inv">12</output></label>
+            <input id="c-inv" type="range" min="1" max="60" value="12" data-c="inv">
+          </div>
+          <div class="slider">
+            <label for="c-min">Minutes spent chasing each one <output for="c-min" data-out="min">25</output></label>
+            <input id="c-min" type="range" min="5" max="90" step="5" value="25" data-c="min">
+          </div>
+          <div class="slider">
+            <label for="c-rate">Your hourly rate <output for="c-rate" data-out="rate">€45</output></label>
+            <input id="c-rate" type="range" min="10" max="200" step="5" value="45" data-c="rate">
+          </div>
+        </div>
+        <div class="result" aria-live="polite">
+          <p class="eyebrow">Paywren gives you back about</p>
+          <p class="big"><span data-r="hours">60</span><small> hours a year</small></p>
+          <p class="worth">worth <strong data-r="money">€2,700</strong> of your time</p>
+          <div class="hourglass" aria-hidden="true"><span data-r-bar></span></div>
+          <p class="note">An estimate: assumes reminders replace the time you spend chasing.</p>
+          <button class="btn btn-cta btn-block" type="button" data-open-modal="signup">Get those hours back</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Features</p>
+          <h2 id="features-title" data-split>Everything a one-person business needs</h2>
+        </div>
+        <ul class="bento">
+          <li class="b-card b-wide spot" data-feature><svg aria-hidden="true"><use href="#i-bell"/></svg><h3>Automatic reminders</h3><p>Three polite emails before and after the due date, written in your tone. Stop them with one click.</p>
+            <div class="b-anim remind" aria-hidden="true"><span>Friendly nudge</span><span>Gentle reminder</span><span>Final notice</span></div></li>
+          <li class="b-card spot" data-feature><svg aria-hidden="true"><use href="#i-card"/></svg><h3>Card payments</h3><p>A pay link on every invoice. Money in your bank in two working days.</p></li>
+          <li class="b-card spot" data-feature><svg aria-hidden="true"><use href="#i-globe"/></svg><h3>Any currency</h3><p>Euro, dollars or lei, converted for your reports at the day's rate.</p>
+            <div class="b-anim cur" aria-hidden="true"><span>€</span><span>$</span><span>lei</span><span>£</span></div></li>
+          <li class="b-card spot" data-feature><svg aria-hidden="true"><use href="#i-chart"/></svg><h3>Reports</h3><p>A monthly export with every invoice, payment and VAT amount.</p></li>
+          <li class="b-card spot" data-feature><svg aria-hidden="true"><use href="#i-layers"/></svg><h3>Templates</h3><p>Send a recurring invoice in under ten seconds.</p></li>
+          <li class="b-card b-wide spot" data-feature><svg aria-hidden="true"><use href="#i-doc"/></svg><h3>PDF that looks good</h3><p>Clean, readable invoices with your logo and colours, ready to attach anywhere.</p>
+            <div class="b-anim swatches" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title" data-split>Simple pricing that grows with you</h2>
+        </div>
+        <div class="billing">
+          <span class="bill-label is-active" data-bill-label="monthly">Monthly</span>
+          <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Annual billing" data-billing><span class="knob" aria-hidden="true"></span></button>
+          <span class="bill-label" data-bill-label="annual">Annual <span class="save">2 months free</span></span>
+        </div>
+        <ul class="plans">
+          <li class="plan spot"><h3>Free</h3><p class="plan-for">For your first clients</p><p class="price"><span class="amount" data-monthly="0" data-annual="0">€0</span><span class="per">forever</span></p><p class="billed">&nbsp;</p><button class="btn btn-outline btn-block" type="button" data-open-modal="signup">Start free</button>
+            <ul class="plan-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Up to 5 clients</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Unlimited invoices</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Card payment links</li></ul></li>
+          <li class="plan plan-featured glow-border"><p class="ribbon">Most popular</p><h3>Pro</h3><p class="plan-for">For full-time freelancers</p><p class="price"><span class="amount" data-monthly="12" data-annual="10">€12</span><span class="per">per month</span></p><p class="billed" data-billed>Billed monthly</p><button class="btn btn-cta btn-block" type="button" data-open-modal="signup">Try Pro free for 14 days</button>
+            <ul class="plan-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Unlimited clients</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Automatic reminders</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Multi-currency</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Accountant export</li></ul></li>
+          <li class="plan spot"><h3>Team</h3><p class="plan-for">Studios, up to 5 people</p><p class="price"><span class="amount" data-monthly="29" data-annual="24">€29</span><span class="per">per month</span></p><p class="billed" data-billed>Billed monthly</p><button class="btn btn-outline btn-block" type="button" data-open-modal="signup">Try Team free</button>
+            <ul class="plan-list"><li><svg aria-hidden="true"><use href="#i-check"/></svg>Everything in Pro</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>5 team members</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Approval before sending</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Priority support</li></ul></li>
+        </ul>
+        <p class="visually-hidden" role="status" data-billing-status></p>
+        <p class="fineprint center">Sample product and prices for a concept project.</p>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title" data-split>Questions, answered</h2>
+        </div>
+        <div class="faq p-faq">
+          <details><summary>Do I need a card to start?</summary><p>No. The Free plan has no time limit, and the Pro and Team trials don't ask for a card either.</p></details>
+          <details><summary>How do the reminders work?</summary><p>You choose when they go out (for example 3 days before, on the day and 7 days after the due date). Each one is a short, friendly email with the payment link.</p></details>
+          <details><summary>Can I switch between monthly and annual?</summary><p>Yes, at any time. Annual billing gives you two months free.</p></details>
+          <details><summary>What happens to my data if I cancel?</summary><p>You can export every invoice and client as PDF and CSV before and after cancelling.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cta p-cta" aria-labelledby="start-title">
+      <div class="wrap cta-box">
+        <h2 id="start-title" data-split>Stop chasing invoices. Start today.</h2>
+        <p>Free for your first five clients. No card, no setup call.</p>
+        <button class="btn btn-cta btn-shine btn-lg" type="button" data-open-modal="signup" data-magnetic>Create free account</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div>
+        <a class="logo" href="#top"><svg aria-hidden="true"><use href="#wren"/></svg>Paywren</a>
+        <p class="concept"><strong>Concept project by Cristian Costea — not a real product.</strong> Premium package: the same SaaS as the Basic page, with a live demo, calculators, scroll storytelling and pop-ups. The app, prices and client names are fictional.</p>
+      </div>
+      <nav aria-label="Footer"><a href="../paywren/">See the Basic package</a><a href="../">All landing page concepts</a></nav>
+    </div>
+  </footer>
+
+  <!-- înscrierea, în doi pași -->
+  <div class="fx-modal" id="signup" hidden role="dialog" aria-modal="true" aria-labelledby="signup-title">
+    <div class="fx-dialog signup-dialog">
+      <button class="fx-x" type="button" data-close-modal aria-label="Close">×</button>
+      <div class="su-logo"><svg aria-hidden="true"><use href="#wren"/></svg></div>
+      <h2 id="signup-title" data-su-title>Create your free account</h2>
+      <p class="su-note">Demo — nothing is sent or stored.</p>
+      <form novalidate data-su>
+        <div data-su-step="1">
+          <div class="field"><label for="su-email">Work email</label><input id="su-email" type="email" autocomplete="email" inputmode="email" placeholder="you@studio.com"></div>
+        </div>
+        <div data-su-step="2" hidden>
+          <div class="field"><label for="su-name">Your name</label><input id="su-name" autocomplete="name"></div>
+          <fieldset class="su-kind"><legend>What do you do?</legend>
+            <label><input type="radio" name="kind" value="design" checked><span>Design</span></label>
+            <label><input type="radio" name="kind" value="dev"><span>Development</span></label>
+            <label><input type="radio" name="kind" value="writing"><span>Writing</span></label>
+            <label><input type="radio" name="kind" value="other"><span>Other</span></label>
+          </fieldset>
+        </div>
+        <div class="su-done" data-su-step="done" hidden tabindex="-1"><p class="su-big">🎉</p><p data-su-done></p></div>
+        <p class="error" data-su-error></p>
+        <button class="btn btn-cta btn-block" type="submit" data-su-next>Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- oferta de la ieșire -->
+  <div class="fx-modal" id="offer" hidden role="dialog" aria-modal="true" aria-labelledby="offer-title">
+    <div class="fx-dialog offer">
+      <button class="fx-x" type="button" data-close-modal aria-label="Close">×</button>
+      <div class="offer-icon" aria-hidden="true"><svg><use href="#i-gift"/></svg></div>
+      <h2 id="offer-title">Wait — three months of Pro, on us</h2>
+      <p>Sample offer for this concept. On a real product the company sets the offer and its terms.</p>
+      <div class="offer-actions"><button class="btn btn-cta" type="button" data-open-modal="signup">Claim the offer</button><button class="btn btn-outline" type="button" data-close-modal>No, thanks</button></div>
+    </div>
+  </div>
+</body>
+</html>

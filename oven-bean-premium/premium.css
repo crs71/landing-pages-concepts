@@ -1,0 +1,164 @@
+/* Oven & Bean / Cuptor & Bob — pachetul Premium. Peste ../oven-bean/style.css și ../shared/fx.css. */
+
+:root { --fx-accent: #B5532E; --fx-ink: #2B1D16; --fx-surface: #FBF5EC; --fx-on-accent: #FFFFFF; }
+body { padding-bottom: 0; }
+.concept-strip strong { color: #FFFFFF; }
+
+/* ---------- ecranul de încărcare: ceașca se umple ---------- */
+.loader-cup { position: relative; width: 90px; height: 80px; border: 5px solid var(--espresso); border-top: 0; border-radius: 0 0 40px 40px; overflow: hidden; }
+.loader-cup::after { content: ''; position: absolute; right: -26px; top: 12px; width: 22px; height: 30px; border: 5px solid var(--espresso); border-left: 0; border-radius: 0 16px 16px 0; }
+.loader-cup .fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: linear-gradient(#C98A4B, #7A4A2E); animation: fill-cup 1.2s ease forwards; }
+@keyframes fill-cup { to { height: 85%; } }
+.loader-steam { position: absolute; width: 50px; left: 20px; top: -54px; opacity: .8; }
+
+/* ---------- butoane ---------- */
+.btn-lg { min-height: 58px; padding: 0 2em; font-size: 1.1rem; }
+.btn-wobble:hover { animation: wobble .6s ease; }
+@keyframes wobble { 25% { transform: rotate(-3deg) scale(1.04); } 50% { transform: rotate(3deg) scale(1.04); } 75% { transform: rotate(-1deg); } }
+
+/* ---------- coșul din header ---------- */
+.cart-btn { position: relative; width: 48px; height: 48px; border: 0; border-radius: 50%; background: transparent; color: var(--espresso); cursor: pointer; display: grid; place-items: center; }
+.cart-btn:hover { background: var(--cream-2); }
+.cart-btn svg { width: 26px; height: 26px; }
+.cart-count { position: absolute; top: 2px; right: 0; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: var(--terra); color: #fff; font: 700 .75rem/20px var(--sans); text-align: center; }
+.cart-count.bump { animation: bump .45s cubic-bezier(.2, 1.8, .4, 1); }
+@keyframes bump { 50% { transform: scale(1.5); } }
+.fly-dot { position: fixed; z-index: 990; width: 16px; height: 16px; margin: -8px 0 0 -8px; border-radius: 50%; background: var(--terra); pointer-events: none; box-shadow: 0 0 0 4px rgba(181, 83, 46, .25); }
+
+/* ---------- hero cu scenă în straturi ---------- */
+.p-hero { position: relative; }
+.batch { display: inline-flex; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 16px; background: #FFFFFF; box-shadow: var(--shadow); }
+.batch svg { width: 26px; height: 26px; color: var(--terra); }
+.batch-label { color: var(--muted); font-size: .9rem; }
+.batch-time { font: 600 1.25rem var(--serif); color: var(--espresso); font-variant-numeric: tabular-nums; }
+.batch.is-out { background: var(--terra); }
+.batch.is-out .batch-label, .batch.is-out svg { color: #fff; }
+
+.scene { position: relative; aspect-ratio: 1; max-width: 460px; width: 100%; margin-inline: auto; }
+.sky { position: absolute; inset: 4%; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 40% 35%, #F7DEC0, var(--caramel) 60%, #D9A46D); transition: background .6s; }
+.sky.is-night { background: radial-gradient(circle at 40% 35%, #3E4A6B, #232B45 65%, #171C30); }
+.sun-moon { position: absolute; right: 18%; top: 14%; width: 16%; aspect-ratio: 1; border-radius: 50%; background: #FFF1C9; box-shadow: 0 0 40px 10px rgba(255, 241, 201, .6); animation: glow 4s ease-in-out infinite; }
+.is-night .sun-moon { background: #F4F1E6; box-shadow: inset -10px -4px 0 0 #C9C4B3, 0 0 30px 6px rgba(244, 241, 230, .3); }
+@keyframes glow { 50% { box-shadow: 0 0 60px 18px rgba(255, 241, 201, .7); } }
+.layer { position: absolute; transition: translate .25s ease-out; }
+.l-cup { width: 50%; left: 22%; top: 34%; }
+.l-steam { width: 18%; left: 33%; top: 19%; }
+.l-steam path { stroke-dasharray: 6 6; animation: steam 2.4s linear infinite; }
+.l-croissant { width: 38%; right: 2%; bottom: 8%; }
+.l-croissant use { transform-origin: center; }
+.l-beans { width: 22%; left: 2%; bottom: 10%; }
+.l-wheat { width: 12%; left: 8%; top: 8%; }
+.l-leaf1 { width: 14%; right: 10%; top: 8%; }
+.l-leaf2 { width: 10%; left: 26%; top: 6%; transform: scaleX(-1); }
+.scene .sticker { left: auto; right: 6%; bottom: auto; top: 46%; }
+.float-y { animation: floaty 5s ease-in-out infinite; }
+
+/* ---------- banda ---------- */
+.p-marquee { background: var(--terra); color: #FFF4E8; padding: 16px 0; font: 600 1.35rem var(--serif); }
+.p-marquee span:nth-child(even) { color: var(--caramel); }
+
+/* ---------- povestea pe orizontală ---------- */
+.story-h { background: var(--cream); padding: 72px 0 40px; overflow: hidden; }
+.story-h-inner { display: grid; gap: 16px; width: min(1120px, 100% - 32px); margin-inline: auto; }
+.story-intro h2 { max-width: 12em; }
+.story-hint { color: var(--terra); font-weight: 600; display: none; }
+.panel-h { position: relative; padding: 28px; border-radius: 28px; min-height: 300px; display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; color: var(--espresso); }
+.panel-h svg { position: absolute; right: 20px; top: 20px; width: 38%; max-width: 150px; opacity: .95; }
+.panel-h h3 { font-size: 1.6rem; margin-bottom: .3em; }
+.panel-h p { margin: 0; max-width: 24em; }
+.ph-time { font: 600 3rem/1 var(--serif); color: rgba(43, 29, 22, .58); margin-bottom: 8px; } /* ≥ 3:1 pentru text mare */
+.ph1 { background: #F3E1CE; } .ph2 { background: #F4D6C3; } .ph3 { background: #DCE3D3; } .ph4 { background: #E8DCC6; }
+.story-note { margin-top: 20px; }
+
+/* ---------- meniul cu filtre ---------- */
+.filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 28px; }
+.filters button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--cream); color: var(--espresso); font: 600 1rem var(--sans); cursor: pointer; transition: background-color .2s, color .2s, transform .2s; }
+.filters button:hover { transform: translateY(-2px); }
+.filters button[aria-pressed="true"] { background: var(--espresso); color: var(--cream); border-color: var(--espresso); }
+.menu-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 16px; }
+.dish { display: flex; flex-direction: column; border-radius: 22px; overflow: hidden; background: var(--cream); box-shadow: var(--shadow); }
+.dish[hidden] { display: none; }
+.dish-art { display: grid; place-items: center; height: 150px; transition: background-color .3s; }
+.dish-art svg { width: 46%; transition: transform .5s cubic-bezier(.2, 1.4, .4, 1); }
+.dish:hover .dish-art svg { transform: scale(1.12) rotate(-6deg); }
+.a1 { background: #F4D6C3; } .a2 { background: #DCE3D3; } .a3 { background: #F3E1CE; } .a4 { background: #E8DCC6; } .a5 { background: #F6E0E0; } .a6 { background: #E7D3C3; }
+.dish-body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.dish-body h3 { font-size: 1.15rem; margin-bottom: 4px; }
+.dish-body p { color: var(--muted); font-size: .92rem; margin-bottom: 12px; flex: 1; }
+.dish-foot { display: flex; align-items: center; justify-content: space-between; }
+.add { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--terra); color: #fff; font: 600 1.6rem/1 var(--sans); cursor: pointer; transition: transform .3s cubic-bezier(.2, 1.6, .4, 1), background-color .2s; }
+.add:hover { transform: rotate(90deg) scale(1.08); background: var(--terra-dark); }
+.add.added { background: var(--sage); }
+
+/* ---------- construiește-ți cafeaua ---------- */
+.builder-grid { display: grid; gap: 32px; align-items: center; }
+.builder-cup { position: relative; width: min(280px, 70%); margin: 0 auto; }
+.glass { position: relative; aspect-ratio: 3 / 4; border: 6px solid var(--espresso); border-top: 0; border-radius: 0 0 46% 46% / 0 0 22% 22%; overflow: hidden; display: flex; flex-direction: column-reverse; background: #FFFFFF; }
+.glass::after { content: ''; position: absolute; right: -2px; top: 18%; width: 10px; height: 40%; border-radius: 6px; background: rgba(255, 255, 255, .7); }
+.layer-c { display: block; width: 100%; height: 0; transition: height .6s cubic-bezier(.2, 1.2, .4, 1); }
+.shot { background: linear-gradient(#5A3220, #3A1F12); }
+.syrup { background: #E9A54B; }
+.milk { background: linear-gradient(#F1DFC9, #E3C8A6); }
+.foam { background: repeating-radial-gradient(circle at 30% 40%, #FFFDF8 0 6px, #F6EBDD 6px 9px); }
+.saucer { display: block; width: 130%; height: 18px; margin: 6px -15% 0; border-radius: 50%; background: var(--espresso); }
+.builder fieldset { border: 0; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+.builder legend { width: 100%; font-weight: 600; margin-bottom: 8px; padding: 0; }
+.pill-opt { margin: 0; cursor: pointer; }
+.pill-opt input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.pill-opt span { display: inline-grid; place-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1.5px solid var(--line); background: #FFFFFF; font-weight: 600; transition: background-color .2s, color .2s, transform .2s; }
+.pill-opt input:checked + span { background: var(--espresso); color: var(--cream); border-color: var(--espresso); transform: scale(1.04); }
+.pill-opt input:focus-visible + span { outline: 3px solid var(--terra); outline-offset: 2px; }
+.builder-name { font: 600 1.4rem var(--serif); margin: 8px 0 16px; }
+.builder-name strong { color: var(--terra-dark); }
+
+/* ---------- rezervare ---------- */
+.p-reserve { text-align: center; background: radial-gradient(circle at 20% 20%, #4A3226, var(--espresso) 60%); }
+.res-box { max-width: 680px; }
+.res-box p { margin-bottom: 26px; }
+
+/* ---------- coșul (panou lateral) ---------- */
+.drawer-wrap { place-items: stretch end; padding: 0; }
+.drawer { width: min(420px, 100%); height: 100%; max-height: none; border-radius: 24px 0 0 24px; transform: translateX(100%); transition: transform .45s cubic-bezier(.2, .9, .2, 1); display: flex; flex-direction: column; }
+.drawer-wrap.is-open .drawer { transform: none; }
+.drawer h2 { font-size: 1.5rem; padding-right: 48px; }
+.cart-list { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 10px; }
+.cart-list li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; padding: 12px 14px; border-radius: 14px; background: #FFFFFF; animation: pop .35s cubic-bezier(.2, 1.4, .4, 1); }
+@keyframes pop { from { opacity: 0; transform: translateX(20px); } }
+.cart-list .ci-name { font-weight: 600; }
+.cart-list .ci-price { font: 600 1rem var(--serif); color: var(--terra-dark); }
+.qty { display: flex; align-items: center; gap: 6px; }
+.qty button { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--cream); cursor: pointer; font-weight: 700; }
+.qty span { min-width: 20px; text-align: center; font-weight: 600; }
+.cart-empty { color: var(--muted); }
+.cart-foot { margin-top: auto; padding-top: 16px; border-top: 1px dashed var(--line); }
+.cart-total { display: flex; justify-content: space-between; align-items: baseline; font: 600 1.4rem var(--serif); }
+.order-done { text-align: center; padding: 20px 0; }
+.done-cup { width: 110px; margin: 0 auto 12px; animation: done-cup .8s cubic-bezier(.2, 1.6, .4, 1); }
+@keyframes done-cup { from { transform: scale(0) rotate(-30deg); } }
+
+/* rezervarea din fereastra pop-up */
+.form-plain .field { margin-bottom: 14px; }
+.people { display: flex; flex-wrap: wrap; gap: 6px; }
+.people button { width: 44px; height: 44px; border-radius: 50%; border: 1.5px solid var(--line); background: #FFFFFF; font: 600 1rem var(--sans); cursor: pointer; transition: background-color .2s, color .2s, transform .2s; }
+.people button[aria-checked="true"] { background: var(--terra); border-color: var(--terra); color: #fff; transform: scale(1.1); }
+
+/* oferta */
+.offer { text-align: center; }
+.offer-icon { width: 72px; height: 72px; margin: 0 auto 12px; border-radius: 22px; background: #F4D6C3; color: var(--terra-dark); display: grid; place-items: center; animation: wiggle 1.4s ease-in-out infinite; }
+.offer-icon svg { width: 36px; height: 36px; }
+@keyframes wiggle { 0%, 60%, 100% { transform: rotate(0); } 70% { transform: rotate(-10deg); } 80% { transform: rotate(10deg); } 90% { transform: rotate(-5deg); } }
+.offer-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+
+@media (min-width: 900px) {
+  .builder-grid { grid-template-columns: .9fr 1.1fr; gap: 64px; }
+  /* pe ecrane late povestea devine o bandă orizontală, mișcată de scroll (GSAP o fixează pe ecran) */
+  .js-hstory .story-h { padding: 0; height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+  .js-hstory .story-h-inner { display: flex; width: max-content; gap: 28px; padding: 0 8vw; margin: 0; }
+  .js-hstory .story-intro { width: 30vw; flex: none; align-self: center; }
+  .js-hstory .story-hint { display: block; }
+  .js-hstory .panel-h { width: 34vw; height: 62vh; flex: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sun-moon, .l-steam path, .offer-icon, .btn-wobble:hover { animation: none !important; }
+  .layer, .drawer, .layer-c { transition: none; }
+}

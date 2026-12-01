@@ -1,0 +1,99 @@
+/* FX — stilurile comune ale efectelor Premium. Culorile vin din variabilele paginii:
+   --fx-accent, --fx-ink, --fx-surface, --fx-on-accent. */
+
+/* ---------- ecranul de încărcare ---------- */
+.fx-loader {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: var(--fx-surface, #fff); transition: opacity .6s ease, visibility .6s;
+}
+.fx-loader.is-done { opacity: 0; visibility: hidden; }
+
+/* ---------- bara de progres ---------- */
+.fx-progress {
+  position: fixed; left: 0; top: 0; z-index: 900; width: 100%; height: 3px;
+  background: var(--fx-accent, #F26B4F); transform: scaleX(0); transform-origin: left; pointer-events: none;
+}
+
+/* ---------- cursorul ---------- */
+.fx-has-cursor, .fx-has-cursor a, .fx-has-cursor button, .fx-has-cursor summary, .fx-has-cursor label { cursor: none; }
+.fx-has-cursor input, .fx-has-cursor select, .fx-has-cursor textarea { cursor: text; }
+.fx-has-cursor select { cursor: pointer; }
+.fx-cursor-dot, .fx-cursor-ring { position: fixed; left: 0; top: 0; z-index: 1200; pointer-events: none; border-radius: 50%; }
+.fx-cursor-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: var(--fx-accent, #F26B4F); }
+.fx-cursor-ring {
+  width: 38px; height: 38px; margin: -19px 0 0 -19px; border: 1.5px solid var(--fx-ink, #0F2A3D);
+  display: grid; place-items: center; font: 700 11px/1 system-ui, sans-serif; color: var(--fx-on-accent, #fff);
+  transition: width .25s, height .25s, margin .25s, background-color .25s, border-color .25s, opacity .2s;
+  mix-blend-mode: normal;
+}
+.fx-cursor-ring.is-hover { width: 64px; height: 64px; margin: -32px 0 0 -32px; border-color: var(--fx-accent, #F26B4F); background: color-mix(in srgb, var(--fx-accent, #F26B4F) 14%, transparent); }
+.fx-cursor-ring.has-text { width: 86px; height: 86px; margin: -43px 0 0 -43px; background: var(--fx-accent, #F26B4F); }
+.fx-cursor-ring.is-down { width: 30px; height: 30px; margin: -15px 0 0 -15px; }
+
+[data-magnetic] { transition: transform .35s cubic-bezier(.2, .8, .2, 1); will-change: transform; }
+[data-tilt] { transition: transform .4s cubic-bezier(.2, .8, .2, 1); will-change: transform; }
+
+/* ---------- confetti ---------- */
+.fx-confetti { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 1100; pointer-events: none; }
+
+/* ---------- notificări ---------- */
+.fx-toasts { position: fixed; left: 16px; bottom: 16px; z-index: 950; display: grid; gap: 10px; max-width: min(380px, calc(100vw - 32px)); }
+.fx-toast {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px 12px 14px; border-radius: 16px;
+  background: var(--fx-ink, #0F2A3D); color: #fff; box-shadow: 0 18px 40px rgba(0, 0, 0, .25); font-size: .92rem; line-height: 1.4;
+  transform: translateY(20px) scale(.96); opacity: 0; transition: transform .4s cubic-bezier(.2, 1.4, .4, 1), opacity .3s;
+}
+.fx-toast.is-in { transform: none; opacity: 1; }
+.fx-toast strong { display: block; }
+.fx-toast-icon { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--fx-accent, #F26B4F); color: var(--fx-on-accent, #fff); font-size: 18px; }
+.fx-toast-x { margin-left: auto; flex: none; width: 32px; height: 32px; border: 0; border-radius: 8px; background: rgba(255, 255, 255, .1); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; }
+
+/* ---------- ferestre pop-up ---------- */
+.fx-modal-open body { overflow: hidden; }
+.fx-modal {
+  position: fixed; inset: 0; z-index: 980; display: grid; place-items: center; padding: 16px;
+  background: rgba(10, 14, 30, .55); backdrop-filter: blur(6px);
+  opacity: 0; transition: opacity .3s;
+}
+.fx-modal[hidden] { display: none; }
+.fx-modal.is-open { opacity: 1; }
+.fx-dialog {
+  position: relative; width: min(560px, 100%); max-height: calc(100dvh - 32px); overflow: auto;
+  background: var(--fx-surface, #fff); color: var(--fx-ink, #0F2A3D); border-radius: 24px; padding: 28px 24px 24px;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, .35);
+  transform: translateY(24px) scale(.96); transition: transform .4s cubic-bezier(.2, 1.3, .4, 1);
+}
+.fx-modal.is-open .fx-dialog { transform: none; }
+.fx-x {
+  position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%;
+  background: color-mix(in srgb, var(--fx-ink, #0F2A3D) 8%, transparent); color: inherit; font-size: 24px; line-height: 1; cursor: pointer;
+}
+.fx-x:hover { background: color-mix(in srgb, var(--fx-ink, #0F2A3D) 16%, transparent); }
+
+/* ---------- bandă care curge (marquee) ---------- */
+.fx-marquee { overflow: hidden; white-space: nowrap; }
+.fx-marquee-track { display: inline-flex; gap: 48px; padding-right: 48px; animation: fx-marquee 28s linear infinite; }
+.fx-marquee:hover .fx-marquee-track { animation-play-state: paused; }
+@keyframes fx-marquee { to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-marquee-track { animation: none; }
+  .fx-toast, .fx-dialog, .fx-modal, .fx-loader { transition: none; }
+}
+
+/* ---------- intrarea din hero, în CSS ---------- */
+/* fill-mode „backwards”: după animație elementul revine la stilurile lui (de ex. înclinarea 3D din JS) */
+@keyframes fx-up { from { opacity: 0; transform: translateY(26px); } }
+@keyframes fx-pop { from { opacity: 0; transform: scale(.4) rotate(-12deg); } }
+@keyframes fx-rise3d { from { opacity: 0; transform: perspective(1000px) translateY(60px) rotateX(18deg); } }
+.fx-ready .fx-in { animation: fx-up .65s cubic-bezier(.2, .8, .2, 1) backwards; }
+.fx-ready .fx-pop { animation: fx-pop .6s cubic-bezier(.2, 1.5, .4, 1) backwards; }
+.fx-ready .fx-rise3d { animation: fx-rise3d 1s cubic-bezier(.2, .8, .2, 1) backwards; }
+.fx-d1 { animation-delay: .08s !important; } .fx-d2 { animation-delay: .16s !important; } .fx-d3 { animation-delay: .24s !important; }
+.fx-d4 { animation-delay: .32s !important; } .fx-d5 { animation-delay: .4s !important; } .fx-d6 { animation-delay: .48s !important; }
+.fx-d7 { animation-delay: .56s !important; } .fx-d8 { animation-delay: .64s !important; }
+
+/* animațiile decorative din afara ecranului stau pe loc (vezi FX.playInView) */
+.fx-pause-offscreen:not(.fx-playing), .fx-pause-offscreen:not(.fx-playing) *,
+.fx-pause-offscreen:not(.fx-playing)::before, .fx-pause-offscreen:not(.fx-playing)::after,
+.fx-pause-offscreen:not(.fx-playing) *::before, .fx-pause-offscreen:not(.fx-playing) *::after { animation-play-state: paused !important; }

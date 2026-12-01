@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oven &amp; Bean — Bakery &amp; coffee in Timișoara (concept)</title>
+  <meta name="description" content="Concept landing page for a bakery-café: bread out of the oven at 7, specialty coffee all day, menu by category and table reservations. In English and Romanian.">
+  <meta name="theme-color" content="#B5532E">
+  <link rel="canonical" href="https://landing-pages-concepts.pages.dev/oven-bean/">
+  <link rel="alternate" hreflang="en" href="https://landing-pages-concepts.pages.dev/oven-bean/?lang=en">
+  <link rel="alternate" hreflang="ro" href="https://landing-pages-concepts.pages.dev/oven-bean/?lang=ro">
+  <link rel="alternate" hreflang="x-default" href="https://landing-pages-concepts.pages.dev/oven-bean/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Oven &amp; Bean (concept)">
+  <meta property="og:title" content="Oven &amp; Bean — Bread from the oven at 7, coffee all day">
+  <meta property="og:description" content="A bilingual (EN/RO) concept landing page for a bakery-café, with a tabbed menu and a table reservation form.">
+  <meta property="og:url" content="https://landing-pages-concepts.pages.dev/oven-bean/">
+  <meta property="og:image" content="https://landing-pages-concepts.pages.dev/oven-bean/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Oven &amp; Bean concept landing page with an illustrated coffee cup and croissant">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:locale:alternate" content="ro_RO">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <!-- limba se alege înainte de randare (?lang=, alegerea salvată, browserul), ca să nu clipească -->
+  <script src="i18n.js"></script>
+  <script src="main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["CafeOrCoffeeShop", "Bakery"],
+    "name": "Oven & Bean (concept project)",
+    "alternateName": "Cuptor & Bob",
+    "description": "Concept website for a fictional bakery-café. Not a real business.",
+    "url": "https://landing-pages-concepts.pages.dev/oven-bean/",
+    "image": "https://landing-pages-concepts.pages.dev/oven-bean/og.png",
+    "servesCuisine": ["Coffee", "Bakery", "Brunch"],
+    "priceRange": "$",
+    "currenciesAccepted": "RON",
+    "acceptsReservations": "True",
+    "menu": "https://landing-pages-concepts.pages.dev/oven-bean/#menu",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Strada Exemplu 7 (sample address)",
+      "addressLocality": "Timișoara",
+      "addressCountry": "RO"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "18:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Ilustrațiile, desenate o singură dată în SVG și refolosite -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="cup" viewBox="0 0 120 120">
+      <path d="M22 50h62v20c0 20-14 34-31 34S22 90 22 70Z" fill="#FBF5EC" stroke="#2B1D16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M84 58h7a11 11 0 0 1 0 22h-9" fill="none" stroke="#2B1D16" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="53" cy="50" rx="31" ry="7" fill="#7A4A2E" stroke="#2B1D16" stroke-width="4"/>
+      <path d="M45 50c3-4 13-4 16 0-3 3-13 3-16 0Z" fill="#E3B887"/>
+      <path d="M12 106h82" stroke="#2B1D16" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="steam" viewBox="0 0 60 50">
+      <path d="M14 46c-6-8 6-12 0-22S8 8 14 2M30 46c-6-8 6-12 0-22S24 8 30 2M46 46c-6-8 6-12 0-22S40 8 46 2" fill="none" stroke="#B5532E" stroke-width="3.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="croissant" viewBox="0 0 120 80">
+      <path d="M8 56C14 30 38 14 60 14s46 16 52 42c-8 6-18 8-26 6-6 6-16 10-26 10s-20-4-26-10c-8 2-18 0-26-6Z" fill="#E3B887" stroke="#2B1D16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M34 62c2-14 8-26 14-34M60 72V22M86 62c-2-14-8-26-14-34" fill="none" stroke="#B5532E" stroke-width="3.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="loaf" viewBox="0 0 120 80">
+      <path d="M10 60c0-28 22-46 50-46s50 18 50 46c0 6-4 10-10 10H20c-6 0-10-4-10-10Z" fill="#C98A4B" stroke="#2B1D16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M36 30l10 14M56 24l10 16M76 28l10 14" stroke="#FBF5EC" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="beans" viewBox="0 0 120 80">
+      <g stroke="#2B1D16" stroke-width="4">
+        <ellipse cx="38" cy="42" rx="20" ry="26" transform="rotate(-25 38 42)" fill="#6B3E26"/>
+        <ellipse cx="82" cy="40" rx="20" ry="26" transform="rotate(20 82 40)" fill="#7A4A2E"/>
+      </g>
+      <path d="M30 20c10 10 2 34 14 44M88 16c-12 10-2 34-14 46" fill="none" stroke="#E3B887" stroke-width="3.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="cake" viewBox="0 0 120 90">
+      <path d="M18 44h84v34H18Z" fill="#F4D6C3" stroke="#2B1D16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M18 44c6 8 12 8 18 0 6 8 12 8 18 0 6 8 12 8 18 0 6 8 12 8 18 0 6 8 12 8 12 0" fill="#B5532E" stroke="#2B1D16" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M10 86h100" stroke="#2B1D16" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="60" cy="30" r="8" fill="#B5532E" stroke="#2B1D16" stroke-width="4"/>
+      <path d="M60 22c2-6 6-8 10-8" fill="none" stroke="#7C8B6F" stroke-width="4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 60 60">
+      <path d="M8 52C8 24 26 8 54 6c0 30-18 46-46 46Z" fill="#7C8B6F"/>
+      <path d="M10 50 44 16" stroke="#FBF5EC" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <p class="concept-strip" data-i18n="strip">Concept project by Cristian Costea — Oven &amp; Bean is not a real café.</p>
+
+  <header class="header" data-header>
+    <div class="wrap header-row">
+      <a class="logo" href="#top">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span data-i18n="brand">Oven &amp; Bean</span>
+      </a>
+      <div class="header-tools">
+        <button class="lang" type="button" data-lang-btn aria-label="RO – schimbă în română">RO</button>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-btn>
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="menuBtn">Menu</span>
+        </button>
+      </div>
+      <nav class="nav" id="site-nav" aria-label="Main" data-nav data-i18n-attr="aria-label:navLabel">
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#story" data-i18n="navStory">Our story</a>
+        <a href="#counter" data-i18n="navToday">Today</a>
+        <a href="#visit" data-i18n="navVisit">Visit</a>
+        <a class="btn btn-cta btn-sm" href="#reserve" data-i18n="navReserve">Reserve a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Bakery &amp; coffee · Timișoara</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Bread from the oven at 7. <em>Coffee from the bean,</em> all day.</h1>
+          <p class="lead" data-i18n="heroLead">Sourdough baked every morning, specialty coffee roasted in town and a long table by the window. Come for breakfast, stay for the second cup.</p>
+          <div class="hero-actions">
+            <a class="btn btn-cta" href="#reserve" data-i18n="heroCta">Reserve a table</a>
+            <a class="btn btn-ghost" href="#menu" data-i18n="heroMenu">See the menu</a>
+          </div>
+          <p class="open-now" data-open-now><svg aria-hidden="true"><use href="#i-clock"/></svg> <span data-open-text>Open daily from 7:00</span></p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div>
+          <svg class="art-leaf l1"><use href="#leaf"/></svg>
+          <svg class="art-leaf l2"><use href="#leaf"/></svg>
+          <svg class="art-steam" viewBox="0 0 60 50"><use href="#steam"/></svg>
+          <svg class="art-cup" viewBox="0 0 120 120"><use href="#cup"/></svg>
+          <svg class="art-croissant" viewBox="0 0 120 80"><use href="#croissant"/></svg>
+          <span class="sticker" data-i18n="sticker">Fresh at 7:00</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="story" aria-labelledby="story-title">
+      <div class="wrap story-grid">
+        <div class="story-art" aria-hidden="true">
+          <svg viewBox="0 0 120 80"><use href="#loaf"/></svg>
+        </div>
+        <div>
+          <p class="eyebrow" data-i18n="storyEyebrow">Our story</p>
+          <h2 id="story-title" data-i18n="storyTitle">A neighbourhood oven with a coffee bar</h2>
+          <p data-i18n="storyP1">We start at four, so the first loaves are on the counter when the doors open at seven. Everything is baked here, in small batches, with flour from a mill an hour away.</p>
+          <p data-i18n="storyP2">The coffee comes from a roaster down the street. Ask for a filter and the barista will tell you where the beans grew and how they taste before you pay.</p>
+          <p class="fineprint" data-i18n="storyNote">The café, the people and the story are invented for this concept project.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meniul pe categorii: taburi accesibile (săgeți, Home/End), prețuri formatate după limbă -->
+    <section class="section section-cream" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow" data-i18n="menuEyebrow">Menu</p>
+          <h2 id="menu-title" data-i18n="menuTitle">What's on the counter</h2>
+          <p data-i18n="menuLead">A short menu that changes with the season. Prices include VAT.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-labelledby="menu-title" data-tabs>
+          <button role="tab" id="tab-coffee" aria-controls="panel-coffee" aria-selected="true" data-i18n="catCoffee">Coffee</button>
+          <button role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected="false" tabindex="-1" data-i18n="catTea">Tea &amp; more</button>
+          <button role="tab" id="tab-bakery" aria-controls="panel-bakery" aria-selected="false" tabindex="-1" data-i18n="catBakery">Bakery</button>
+          <button role="tab" id="tab-brunch" aria-controls="panel-brunch" aria-selected="false" tabindex="-1" data-i18n="catBrunch">Brunch</button>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-coffee" aria-labelledby="tab-coffee" tabindex="0">
+          <ul class="menu-list">
+            <li><span class="item"><span data-i18n="mEspresso">Espresso</span><small data-i18n="mEspressoD">Seasonal single origin</small></span><span class="price" data-price="9"></span></li>
+            <li><span class="item"><span data-i18n="mFlat">Flat white</span><small data-i18n="mFlatD">Double shot, silky milk</small></span><span class="price" data-price="15"></span></li>
+            <li><span class="item"><span data-i18n="mCappuccino">Cappuccino</span><small data-i18n="mCappuccinoD">The classic, 180 ml</small></span><span class="price" data-price="14"></span></li>
+            <li><span class="item"><span data-i18n="mFilter">Filter of the day</span><small data-i18n="mFilterD">Ask what's brewing</small></span><span class="price" data-price="16"></span></li>
+            <li><span class="item"><span data-i18n="mCold">Cold brew</span><small data-i18n="mColdD">Steeped for 18 hours</small></span><span class="price" data-price="17"></span></li>
+            <li><span class="item"><span data-i18n="mOat">Plant milk</span><small data-i18n="mOatD">Oat or almond, any drink</small></span><span class="price" data-price="3" data-plus></span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-tea" aria-labelledby="tab-tea" tabindex="0" hidden>
+          <ul class="menu-list">
+            <li><span class="item"><span data-i18n="mTea">Loose-leaf tea</span><small data-i18n="mTeaD">Green, black or herbal</small></span><span class="price" data-price="12"></span></li>
+            <li><span class="item"><span data-i18n="mChai">Spiced chai</span><small data-i18n="mChaiD">House blend, steamed milk</small></span><span class="price" data-price="16"></span></li>
+            <li><span class="item"><span data-i18n="mCocoa">Hot chocolate</span><small data-i18n="mCocoaD">70% dark chocolate</small></span><span class="price" data-price="15"></span></li>
+            <li><span class="item"><span data-i18n="mLemonade">Homemade lemonade</span><small data-i18n="mLemonadeD">Lemon, mint, a little honey</small></span><span class="price" data-price="14"></span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-bakery" aria-labelledby="tab-bakery" tabindex="0" hidden>
+          <ul class="menu-list">
+            <li><span class="item"><span data-i18n="mCroissant">Butter croissant</span><small data-i18n="mCroissantD">Laminated over three days</small></span><span class="price" data-price="11"></span></li>
+            <li><span class="item"><span data-i18n="mCinnamon">Cinnamon roll</span><small data-i18n="mCinnamonD">Cardamom sugar on top</small></span><span class="price" data-price="13"></span></li>
+            <li><span class="item"><span data-i18n="mCozonac">Cozonac slice</span><small data-i18n="mCozonacD">Walnut and cocoa, Romanian sweet bread</small></span><span class="price" data-price="12"></span></li>
+            <li><span class="item"><span data-i18n="mSourdough">Sourdough loaf</span><small data-i18n="mSourdoughD">800 g, to take home</small></span><span class="price" data-price="22"></span></li>
+          </ul>
+        </div>
+        <div class="panel" role="tabpanel" id="panel-brunch" aria-labelledby="tab-brunch" tabindex="0" hidden>
+          <ul class="menu-list">
+            <li><span class="item"><span data-i18n="mToast">Sourdough toast</span><small data-i18n="mToastD">Butter and apricot jam</small></span><span class="price" data-price="18"></span></li>
+            <li><span class="item"><span data-i18n="mEggs">Eggs on toast</span><small data-i18n="mEggsD">Two eggs your way, greens</small></span><span class="price" data-price="32"></span></li>
+            <li><span class="item"><span data-i18n="mZacusca">Zacuscă &amp; cheese plate</span><small data-i18n="mZacuscaD">Roasted vegetable spread, telemea, bread</small></span><span class="price" data-price="34"></span></li>
+            <li><span class="item"><span data-i18n="mGranola">Granola bowl</span><small data-i18n="mGranolaD">Yoghurt, honey, seasonal fruit</small></span><span class="price" data-price="26"></span></li>
+          </ul>
+        </div>
+        <p class="fineprint center" data-i18n="menuNote">Sample menu and prices for a concept project.</p>
+      </div>
+    </section>
+
+    <section class="section" id="counter" aria-labelledby="counter-title">
+      <div class="wrap">
+        <div class="section-head center">
+          <p class="eyebrow" data-i18n="todayEyebrow">Today at the counter</p>
+          <h2 id="counter-title" data-i18n="todayTitle">Baked this morning</h2>
+        </div>
+        <ul class="tiles">
+          <li class="tile t1"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#croissant"/></svg><span data-i18n="tile1">Croissants, out at 7:00</span></li>
+          <li class="tile t2"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#loaf"/></svg><span data-i18n="tile2">Sourdough, until it's gone</span></li>
+          <li class="tile t3"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#cup"/></svg><span data-i18n="tile3">Filter: Ethiopia, washed</span></li>
+          <li class="tile t4"><svg viewBox="0 0 120 90" aria-hidden="true"><use href="#cake"/></svg><span data-i18n="tile4">Plum cake, Saturday only</span></li>
+          <li class="tile t5"><svg viewBox="0 0 120 80" aria-hidden="true"><use href="#beans"/></svg><span data-i18n="tile5">Beans to take home, 250 g</span></li>
+          <li class="tile t6"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#leaf"/></svg><span data-i18n="tile6">A quiet table by the window</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Rezervarea: orele se generează după programul zilei alese; în demo nu se trimite nimic -->
+    <section class="section section-dark" id="reserve" aria-labelledby="reserve-title">
+      <div class="wrap reserve-grid">
+        <div>
+          <p class="eyebrow eyebrow-light" data-i18n="resEyebrow">Reservations</p>
+          <h2 id="reserve-title" data-i18n="resTitle">Save a table</h2>
+          <p data-i18n="resLead">Walk-ins are always welcome. For groups or weekend brunch, reserve and we keep the table for 15 minutes.</p>
+          <ul class="checks">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> <span data-i18n="resC1">Free, no deposit</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> <span data-i18n="resC2">Up to 8 people online</span></li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> <span data-i18n="resC3">Confirmation by email</span></li>
+          </ul>
+        </div>
+
+        <form class="form" novalidate data-form aria-describedby="demo-note">
+          <p class="demo-note" id="demo-note" data-i18n="demoNote">Demo form — submissions are disabled and nothing is sent.</p>
+          <div class="error-summary" tabindex="-1" hidden data-error-summary>
+            <h3 data-i18n="errTitle">Please check these fields</h3>
+            <ul data-error-list></ul>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="r-date" data-i18n="lDate">Day</label>
+              <input id="r-date" name="date" type="date" required aria-describedby="e-date">
+              <p class="error" id="e-date"></p>
+            </div>
+            <div class="field">
+              <label for="r-time" data-i18n="lTime">Time</label>
+              <select id="r-time" name="time" required aria-describedby="h-time e-time">
+                <option value="" data-i18n="optTimeFirst">Choose a day first</option>
+              </select>
+              <p class="hint" id="h-time" data-hours-hint></p>
+              <p class="error" id="e-time"></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="r-people" data-i18n="lPeople">People</label>
+            <select id="r-people" name="people" required aria-describedby="e-people"></select>
+            <p class="error" id="e-people"></p>
+          </div>
+
+          <div class="field">
+            <label for="r-name" data-i18n="lName">Name</label>
+            <input id="r-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+            <p class="error" id="e-name"></p>
+          </div>
+
+          <div class="field">
+            <label for="r-email" data-i18n="lEmail">Email</label>
+            <input id="r-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+            <p class="error" id="e-email"></p>
+          </div>
+
+          <button class="btn btn-cta btn-block" type="submit" data-i18n="submit">Reserve the table</button>
+
+          <div class="success" role="status" tabindex="-1" hidden data-success>
+            <svg aria-hidden="true"><use href="#i-check"/></svg>
+            <div>
+              <h3 data-i18n="okTitle">Table requested — demo only</h3>
+              <p data-success-text></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div>
+          <p class="eyebrow" data-i18n="visitEyebrow">Visit</p>
+          <h2 id="visit-title" data-i18n="visitTitle">Find the bakery</h2>
+          <table class="hours">
+            <caption class="visually-hidden" data-i18n="hoursCaption">Opening hours</caption>
+            <tbody>
+              <tr><th scope="row" data-i18n="hWeek">Monday – Friday</th><td>7:00 – 20:00</td></tr>
+              <tr><th scope="row" data-i18n="hWeekend">Saturday – Sunday</th><td>8:00 – 18:00</td></tr>
+            </tbody>
+          </table>
+          <p class="address"><svg aria-hidden="true"><use href="#i-pin"/></svg> <span data-i18n="address">Strada Exemplu 7, Timișoara</span> <span class="tag" data-i18n="sample">sample address</span></p>
+          <a class="btn btn-cta" href="#reserve" data-i18n="visitCta">Reserve a table</a>
+        </div>
+        <div class="map" data-map>
+          <svg class="map-art" viewBox="0 0 400 300" aria-hidden="true">
+            <rect width="400" height="300" fill="#F1E6D6"/>
+            <path d="M0 210C90 190 150 240 230 220S350 170 400 185V300H0Z" fill="#DCCFB8"/>
+            <path d="M-10 90 410 130M150 -10 120 310M290 -10 300 310M-10 250 410 240" stroke="#FBF5EC" stroke-width="16"/>
+            <circle cx="200" cy="140" r="34" fill="#B9C4AE"/>
+            <circle cx="206" cy="112" r="16" fill="#B5532E"/>
+            <circle cx="206" cy="112" r="6" fill="#FBF5EC"/>
+          </svg>
+          <button class="btn btn-dark map-btn" type="button" data-map-btn data-i18n="mapBtn">Show map</button>
+          <p class="map-note" data-i18n="mapNote">Loads OpenStreetMap only when you ask for it.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <div>
+        <a class="logo logo-light" href="#top"><span class="logo-dot" aria-hidden="true"></span><span data-i18n="brand">Oven &amp; Bean</span></a>
+        <p class="concept" data-i18n="concept"><strong>Concept project by Cristian Costea — not a real business.</strong> The café, menu, prices and address are fictional. Built with HTML, CSS and JavaScript, in English and Romanian.</p>
+      </div>
+      <nav aria-label="Footer" data-i18n-attr="aria-label:footerNav">
+        <a href="#menu" data-i18n="navMenu">Menu</a>
+        <a href="#reserve" data-i18n="navReserveShort">Reserve</a>
+        <a href="../oven-bean-premium/" data-i18n="seePremium">See the Premium package</a>
+        <a href="../" data-i18n="more">More landing page concepts</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" data-sticky-cta>
+    <a class="btn btn-cta btn-block" href="#reserve" data-i18n="heroCta">Reserve a table</a>
+  </div>
+</body>
+</html>
